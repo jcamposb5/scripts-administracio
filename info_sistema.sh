@@ -1,5 +1,5 @@
 #!/bin/bash
-echo "=== INFORMACIÓ DE LA MÀQUINA ==="
+echo "=== INFORMACIÓ DE LA MÀQUINA - PROPIETARI ==="
 hostname
 uname -a
 echo "=== ÚS DE DISC DE LA PARTICIÓ ==="
@@ -8,4 +8,4 @@ echo "=== ÚS DE LA MEMÒRIA RAM ==="
 free -h
 echo "=== PROCESSOS AMB MÉS CONSUM DE RAM ==="
 ps aux --sort=-%mem | head -n 6
-echo "=== INFORMACIÓ DE LA MÀQUINA - PROPIETARI ==="
+
